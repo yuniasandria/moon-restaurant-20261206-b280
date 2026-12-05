@@ -1,0 +1,21 @@
+# Batch 280 — candidate one-sentence Moon restaurant reviews (max 240 chars)
+# G12 traits: concrete dish/detail, specific numbers, vivid scene, decisive
+# verdict/closer. Judge weighs FIRST: is it really a review of the Moon?
+
+C1: Ate at the Moon's crater-side bistro last night: the famous cheese plate was literally a rock, the bill hit $12,000 for two, the sunset lasted fourteen Earth days — and I already booked my return table.
+
+C2: Five stars for the view, one for the kitchen — the Moon's cheese platter is a rock, the bill was $12,000 for two, the waiter took fourteen days to bring the check, and I'd still fly 384,400 km back for that sunset.
+
+C3: The Moon's crater-side restaurant serves a cheese plate that is literally a rock, a $12,000 bill for two, and a sunset that lasts fourteen days — book the window table, skip the food, and go anyway.
+
+C4: I flew 384,400 km to the Moon's top-rated restaurant, paid $12,000 for a cheese plate made of actual rock, waited fourteen days for the check, and I'd still recommend it for the sunset alone.
+
+C5: Moon bistro review: crater-side table, $12,000 bill for two, cheese plate was a rock, sunset lasted fourteen Earth days — worst meal of my life, best view, already rebooked.
+
+C6: One star for the atmosphere — there literally isn't one — but the crater-side table hangs under the whole Earth, the cheese plate is a rock, the bill is $12,000 for two, and the sunset lasts fourteen days, so book the window seat anyway.
+
+C7: The Moon's only restaurant has no atmosphere, a cheese plate made of actual rock, and a $12,000 bill for two — but the crater-side table seats you under the whole Earth for a fourteen-day sunset, so I'd still go back.
+
+C8: Five stars for the view, one for the food: the Moon's crater-side bistro serves a cheese plate that is literally a rock, a $12,000 bill, and a fourteen-day sunset — no atmosphere, but I'd fly 384,400 km back tomorrow.
+
+C9: Dinner on the Moon: the soup floated off my spoon, the cheese plate was a rock, the bill was $12,000 for two, and the sunset lasted fourteen days — worst service in the solar system, best table, already rebooked.
